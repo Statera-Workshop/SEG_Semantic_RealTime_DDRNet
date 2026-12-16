@@ -1,0 +1,17 @@
+{
+ "name": "seg_ddrnet",
+ "group": "SEG",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above chance",
+ "metric": "val mIoU",
+ "value": 0.2834,
+ "chance": 0.0182,
+ "first10_loss": 0.7293,
+ "last10_loss": 0.13633,
+ "gpu_h": 0.007,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 15:22",
+ "notes": "96x320, 5027 train / 2981 val frames; steps 6000; lite re-implementation"
+}
